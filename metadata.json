@@ -1,0 +1,6 @@
+{
+  "name": "VeriLens",
+  "description": "Human-Proof Camera & Media Authenticity Authenticator with Pixel DNA watermarking, perceptual hashing, edit X-ray scanner, and live sensor telemetry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

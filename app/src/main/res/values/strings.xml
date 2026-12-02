@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">VeriLens</string>
+    <string name="tab_capture">Camera</string>
+    <string name="tab_verify">Verify</string>
+    <string name="tab_vault">Vault</string>
+    <string name="camera_permission_title">Live Hardware Camera Required</string>
+    <string name="camera_permission_desc">VeriLens enforces strict live-only capture with real-time sensor attestation. Gallery uploads are disabled in Capture mode.</string>
+    <string name="grant_camera_access">Enable Rear Camera</string>
+    <string name="capture_sealed">Capture Sealed</string>
+    <string name="download_whatsapp_safe">Save WhatsApp-Safe JPEG</string>
+    <string name="share_proof_certificate">Share Proof Certificate</string>
+</resources>
